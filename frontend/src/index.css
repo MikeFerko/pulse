@@ -1,0 +1,26 @@
+*, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
+
+:root {
+  --canvas:       #faf9f5;
+  --card:         #efe9de;
+  --dark:         #181715;
+  --ink:          #141413;
+  --body:         #3d3d3a;
+  --muted:        #6c6a64;
+  --on-dark:      #faf9f5;
+  --on-dark-soft: #a09d96;
+  --primary:      #cc785c;
+  --teal:         #5db8a6;
+  --amber:        #e8a55a;
+  --green:        #5db872;
+  --hairline:     #e6dfd8;
+}
+
+html, body {
+  background: var(--canvas);
+  color: var(--body);
+  font-family: 'Inter', sans-serif;
+  font-size: 15px;
+  line-height: 1.5;
+  -webkit-font-smoothing: antialiased;
+}
